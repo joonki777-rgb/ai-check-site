@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1B2A41">
+<title>등재 기준 정의서 — AI Check</title>
+<meta name="description" content="AI Check가 기업의 AI 채용도구 사용 현황을 기록할 때 따르는 기준의 전문입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+<noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
+</head>
+<body class="doc">
+
+<div class="top">
+  <div class="wrap">
+    <span><b>AI CHECK</b> — AI 채용 기록</span>
+    <span><a href="index.html">첫 화면</a> · 문서 AIC-CRITERIA-V1</span>
+  </div>
+</div>
+
+<div class="wrap">
+
+<header class="site">
+  <p class="doc-meta">문서 · 등재 기준 정의서 v1 · 2026-07</p>
+  <h1>무엇을 근거로 기록하는가</h1>
+  <p class="lede">이 문서는 AI Check가 "이 기업은 채용에 AI를 쓴다/쓰지 않는다"라고
+  기록할 때 따르는 기준의 전문입니다. 모든 등재는 이 기준으로만 이루어집니다.</p>
+</header>
+
+<section>
+  <div class="panel reveal">
+    <span class="no">01 · SOURCES</span>
+    <h2>근거의 우선순위</h2>
+    <p>공개 자료를 우선 근거로 삼습니다. 채용공고, 기업 공식 채널의 안내,
+    언론 보도가 여기에 해당합니다. 누구든 같은 자료를 찾아
+    기록을 검증할 수 있어야 하기 때문입니다.</p>
+    <p>구직자 제보는 두 번째 근거입니다. 다만 제보는 그 자체로 등재되지 않고,
+    검증 가능한 단서 — 응시 화면의 로고나 서비스명, 응시 URL, 안내 메일의
+    발신 주소 — 를 확인한 뒤에만 반영합니다.</p>
+  </div>
+</section>
+
+<section>
+  <div class="panel reveal">
+    <span class="no">02 · UNVERIFIED</span>
+    <h2>미확인의 원칙</h2>
+    <p>근거가 부족하면 추측으로 채우지 않고 <b>'미확인'</b>으로 남깁니다.</p>
+    <p>미확인은 기업의 잘못이 아니라 우리 지식의 공백입니다.
+    그래서 확인되지 않은 기업의 실명은 목록으로 공개하지 않습니다.
+    이름만 나열되어도 블랙리스트처럼 읽힐 수 있기 때문입니다.</p>
+  </div>
+</section>
+
+<section>
+  <div class="panel reveal">
+    <span class="no">03 · VENDOR</span>
+    <h2>제품명과 벤더명의 구분</h2>
+    <p>채용 화면에 보이는 서비스명과 그것을 만든 회사는 다를 수 있습니다.
+    AI Check는 이 둘을 구분해 기록하며, 어느 회사의 도구인지에 대한 판정은
+    광고나 소문이 아니라 공개된 근거로만 내립니다.</p>
+  </div>
+</section>
+
+<section>
+  <div class="panel reveal">
+    <span class="no">04 · NEUTRAL</span>
+    <h2>기록이지 고발이 아니다</h2>
+    <p>AI Check는 기업이 채용에 AI를 쓰는 것 자체를 문제 삼지 않습니다.
+    사용·미사용·미확인을 같은 무게로, 같은 형식으로 남깁니다.
+    판단은 이 기록을 읽는 각자의 몫입니다.</p>
+  </div>
+</section>
+
+<section>
+  <div class="panel reveal">
+    <span class="no">05 · CORRECTIONS</span>
+    <h2>정정과 이력</h2>
+    <p>기록에 오류가 있다는 지적을 받으면 근거를 확인한 뒤 정정합니다.
+    정정하더라도 원래 기록을 지우는 것이 아니라 변경 이력을 함께 남겨,
+    무엇이 언제 왜 바뀌었는지 추적할 수 있게 합니다.</p>
+    <p>정정 요청: <a href="mailto:aicheck17@gmail.com">aicheck17@gmail.com</a>
+    — 근거 자료를 첨부해 보내주시면 확인이 빨라집니다.</p>
+  </div>
+</section>
+
+<section>
+  <div class="panel reveal">
+    <span class="no">06 · PRIVACY</span>
+    <h2>개인정보</h2>
+    <p>제보는 익명으로 받습니다. 주민등록번호·생년월일·전화번호 같은
+    개인식별정보는 수집하지 않으며, 제보자가 보내는 화면 자료에도
+    개인정보를 가린 뒤 보내도록 안내합니다.</p>
+  </div>
+  <a class="back-link" href="index.html">← 첫 화면으로</a>
+</section>
+
+</div>
+
+<script>
+// 감지기 대신 위치 직접 확인 — 빠른 스크롤·앵커 점프에도 놓치는 요소가 없다
+const pending = new Set(document.querySelectorAll('.reveal'));
+function sweep() {
+  for (const el of [...pending]) {
+    if (el.getBoundingClientRect().top < window.innerHeight * 0.95) {
+      el.classList.add('in');
+      pending.delete(el);
+    }
+  }
+}
+['scroll', 'resize', 'load', 'pageshow'].forEach((ev) => addEventListener(ev, sweep, { passive: true }));
+document.addEventListener('visibilitychange', sweep);
+sweep();
+</script>
+
+</body>
+</html>
