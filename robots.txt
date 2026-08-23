@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /drafts/
+Sitemap: https://joonki777-rgb.github.io/ai-check-site/sitemap.xml
